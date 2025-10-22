@@ -1,4 +1,7 @@
-## Hi there 👋
+hello, i'm kaan!<br />
+i study cs at arizona state university<br />
+my passion is react.js<br />
+and i really love dogs !<br />
 
 <!--
 **wtrfl/wtrfl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
